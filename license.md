@@ -192,4 +192,4 @@ Use the button in the Quick Start section.
 
 ---
 
-*Don't Starve Together · Updated 2026-12-15 · Shared under the MIT License*
+*Don't Starve Together · Updated 2026-12-16 · Shared under the MIT License*
